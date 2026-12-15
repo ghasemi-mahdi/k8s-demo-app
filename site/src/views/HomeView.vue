@@ -1,10 +1,11 @@
 
 <script setup>
+import { getConfig } from '@/config' 
 import { ref, onMounted } from 'vue'
 import StatusBadge from '../components/StatusBadge.vue'
 import InfoTable from '../components/InfoTable.vue'
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || ''
+const API_BASE_URL = getConfig().API_BASE_URL
 
 const status = ref('checking')
 const info = ref(null)
