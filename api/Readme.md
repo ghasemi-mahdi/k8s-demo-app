@@ -8,10 +8,7 @@ docker images demo-api
 
 ### Run the container & Check
 ```bash
-docker run -d \
-  --name demo-api \
-  -p 8000:8000 \
-  demo-api:1.0
+docker run -d --name demo-api  -e SITE_URL="http://localhost:8080" -p 8000:8000  demo-api:1.0
 ```
 
 ```bash
